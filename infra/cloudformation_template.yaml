@@ -1,0 +1,4 @@
+
+AWSTemplateFormatVersion: '2010-09-09'
+Description: IHPS minimal infra placeholder (SageMaker + S3)
+Resources: {}

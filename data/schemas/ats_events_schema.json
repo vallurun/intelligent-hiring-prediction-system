@@ -1,0 +1,36 @@
+{
+  "fields": [
+    {
+      "name": "candidate_id",
+      "type": "int"
+    },
+    {
+      "name": "role_level",
+      "type": "int"
+    },
+    {
+      "name": "years_exp",
+      "type": "float"
+    },
+    {
+      "name": "screen_score",
+      "type": "float"
+    },
+    {
+      "name": "onsite_score",
+      "type": "float"
+    },
+    {
+      "name": "location_match",
+      "type": "int"
+    },
+    {
+      "name": "recruiter_touch_ct",
+      "type": "int"
+    },
+    {
+      "name": "converted",
+      "type": "int"
+    }
+  ]
+}
